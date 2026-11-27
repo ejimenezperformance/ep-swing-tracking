@@ -1,0 +1,255 @@
+{
+ "swings": 914357,
+ "batter_seasons": 1982,
+ "reliability_n70_median": [
+  {
+   "metric": "swing_path_tilt",
+   "unit": "swings",
+   "n70": 5.0
+  },
+  {
+   "metric": "bat_speed",
+   "unit": "swings",
+   "n70": 6.8
+  },
+  {
+   "metric": "swing_length",
+   "unit": "swings",
+   "n70": 8.9
+  },
+  {
+   "metric": "fast_swing",
+   "unit": "swings",
+   "n70": 11.5
+  },
+  {
+   "metric": "attack_angle",
+   "unit": "swings",
+   "n70": 18.1
+  },
+  {
+   "metric": "attack_direction",
+   "unit": "swings",
+   "n70": 35.2
+  },
+  {
+   "metric": "ideal_aa",
+   "unit": "swings",
+   "n70": 95.2
+  },
+  {
+   "metric": "xwoba",
+   "unit": "PA",
+   "n70": 337.8
+  },
+  {
+   "metric": "woba",
+   "unit": "PA",
+   "n70": 828.2
+  }
+ ],
+ "first_n_2026": {
+  "bat_speed": [
+   {
+    "n": 10,
+    "r": 0.819,
+    "batters": 377
+   },
+   {
+    "n": 25,
+    "r": 0.882,
+    "batters": 377
+   },
+   {
+    "n": 50,
+    "r": 0.916,
+    "batters": 377
+   },
+   {
+    "n": 100,
+    "r": 0.937,
+    "batters": 377
+   }
+  ],
+  "swing_length": [
+   {
+    "n": 10,
+    "r": 0.796,
+    "batters": 377
+   },
+   {
+    "n": 25,
+    "r": 0.868,
+    "batters": 377
+   },
+   {
+    "n": 50,
+    "r": 0.91,
+    "batters": 377
+   },
+   {
+    "n": 100,
+    "r": 0.938,
+    "batters": 377
+   }
+  ],
+  "attack_angle": [
+   {
+    "n": 10,
+    "r": 0.687,
+    "batters": 377
+   },
+   {
+    "n": 25,
+    "r": 0.765,
+    "batters": 377
+   },
+   {
+    "n": 50,
+    "r": 0.819,
+    "batters": 377
+   },
+   {
+    "n": 100,
+    "r": 0.855,
+    "batters": 377
+   }
+  ],
+  "swing_path_tilt": [
+   {
+    "n": 10,
+    "r": 0.844,
+    "batters": 377
+   },
+   {
+    "n": 25,
+    "r": 0.884,
+    "batters": 377
+   },
+   {
+    "n": 50,
+    "r": 0.918,
+    "batters": 377
+   },
+   {
+    "n": 100,
+    "r": 0.937,
+    "batters": 377
+   }
+  ],
+  "woba (PA)": [
+   {
+    "n": 10,
+    "r": -0.05,
+    "batters": 266
+   },
+   {
+    "n": 25,
+    "r": 0.038,
+    "batters": 266
+   },
+   {
+    "n": 50,
+    "r": -0.024,
+    "batters": 266
+   },
+   {
+    "n": 100,
+    "r": 0.072,
+    "batters": 266
+   }
+  ]
+ },
+ "prediction": {
+  "woba": {
+   "target": "woba",
+   "train_pairs": 225,
+   "test_pairs": 228,
+   "rmse": {
+    "results": 0.0283,
+    "swing": 0.0298,
+    "both": 0.0279,
+    "mean": 0.0311
+   },
+   "both_vs_results": {
+    "gain": 0.0136,
+    "ci": [
+     -0.0012,
+     0.0284
+    ],
+    "label": "NOT CONFIRMED"
+   },
+   "coef_both": {
+    "woba": 0.0058,
+    "xwoba": 0.0059,
+    "k_rate": -0.0031,
+    "bb_rate": 0.0032,
+    "bat_speed": 0.0017,
+    "swing_length": 0.0002,
+    "attack_angle": 0.0015,
+    "attack_direction": -0.0006,
+    "swing_path_tilt": 0.0007,
+    "ideal_aa": -0.0001,
+    "fast_swing": 0.0024
+   },
+   "univariate_r_next": {
+    "woba": 0.459,
+    "xwoba": 0.495,
+    "k_rate": -0.045,
+    "bb_rate": 0.223,
+    "bat_speed": 0.253,
+    "swing_length": 0.086,
+    "attack_angle": 0.06,
+    "attack_direction": -0.041,
+    "swing_path_tilt": 0.063,
+    "ideal_aa": 0.043,
+    "fast_swing": 0.297
+   }
+  },
+  "xwoba": {
+   "target": "xwoba",
+   "train_pairs": 225,
+   "test_pairs": 228,
+   "rmse": {
+    "results": 0.0245,
+    "swing": 0.0269,
+    "both": 0.0242,
+    "mean": 0.0311
+   },
+   "both_vs_results": {
+    "gain": 0.0103,
+    "ci": [
+     -0.0144,
+     0.0341
+    ],
+    "label": "NOT CONFIRMED"
+   },
+   "coef_both": {
+    "woba": 0.0035,
+    "xwoba": 0.012,
+    "k_rate": -0.0015,
+    "bb_rate": 0.0036,
+    "bat_speed": 0.0028,
+    "swing_length": -0.0006,
+    "attack_angle": 0.0012,
+    "attack_direction": 0.002,
+    "swing_path_tilt": 0.0025,
+    "ideal_aa": 0.0009,
+    "fast_swing": 0.0026
+   },
+   "univariate_r_next": {
+    "woba": 0.531,
+    "xwoba": 0.645,
+    "k_rate": 0.09,
+    "bb_rate": 0.335,
+    "bat_speed": 0.399,
+    "swing_length": 0.129,
+    "attack_angle": 0.085,
+    "attack_direction": 0.029,
+    "swing_path_tilt": 0.156,
+    "ideal_aa": 0.046,
+    "fast_swing": 0.42
+   }
+  }
+ }
+}
